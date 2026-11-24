@@ -182,7 +182,7 @@ target_include_directories(
   "$<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>" "$<INSTALL_INTERFACE:include/${PROJECT_NAME}>"
   ${EIGEN3_INCLUDE_DIR}
 )
-ament_target_dependencies(${PROJECT_NAME} Eigen3)
+target_link_libraries(${PROJECT_NAME} INTERFACE Eigen3::Eigen)
 
 # Add Doxygen documentation
 add_subdirectory(doc/doxygen)

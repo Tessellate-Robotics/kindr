@@ -201,7 +201,7 @@ ament_add_gtest(test_${PROJECT_NAME}
 )
 target_include_directories(test_${PROJECT_NAME} PRIVATE "$<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>")
 target_link_libraries(test_${PROJECT_NAME} ${PROJECT_NAME})
-ament_target_dependencies(test_${PROJECT_NAME} Eigen3)
+target_link_libraries(test_${PROJECT_NAME} Eigen3::Eigen)
 
 
 endif()
